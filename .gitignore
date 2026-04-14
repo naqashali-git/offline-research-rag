@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Env
+.env
+.env.*
+!.env.example
+
+# Data/runtime artifacts
+data/processed/*
+!data/processed/.gitkeep
+data/chunks/*
+!data/chunks/.gitkeep
+data/indexes/*
+!data/indexes/.gitkeep
+logs/
+*.log
+runtime/
+
+# Private corpus (configurable external mount)
+private_corpus/
+corpora/
+
+# Model/cache artifacts
+models/
+.huggingface/
+.cache/
+ollama_models/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+
+# Qdrant local storage
+qdrant_storage/

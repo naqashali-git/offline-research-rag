@@ -1,0 +1,9 @@
+Offline RAG for Private Research
+Authors: A. Researcher; B. Engineer
+Year: 2025
+
+## Abstract
+This document studies local-first retrieval-augmented generation systems.
+
+## Findings
+A conservative embedding model and strict citation prompting reduced hallucination risk.

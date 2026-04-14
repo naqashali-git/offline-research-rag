@@ -1,0 +1,5 @@
+queries:
+  - id: q1
+    question: What reduced hallucination risk?
+    expected_doc_ids: [paper1_txt]
+    required_citation: true

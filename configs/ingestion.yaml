@@ -1,0 +1,22 @@
+ingestion:
+  include_extensions:
+    - .pdf
+    - .docx
+    - .txt
+    - .md
+    - .markdown
+    - .tex
+    - .pptx
+    - .ipynb
+    - .csv
+    - .eml
+  exclude_globs:
+    - "**/~$*"
+    - "**/.ipynb_checkpoints/**"
+  chunking:
+    target_chars: 1200
+    overlap_chars: 200
+    min_chunk_chars: 200
+  metadata:
+    default_visibility: private
+    sidecar_extension: .meta.yaml
