@@ -1,0 +1,18 @@
+version: "3.9"
+
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.9.2
+    container_name: offline-rag-qdrant
+    ports:
+      - "6333:6333"
+    volumes:
+      - ./data/indexes/qdrant:/qdrant/storage
+
+  ollama:
+    image: ollama/ollama:latest
+    container_name: offline-rag-ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ./data/indexes/ollama:/root/.ollama
