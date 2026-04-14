@@ -66,4 +66,4 @@ make run-ui
 - ADRs: `docs/adr/`
 
 ## License
-MIT (`LICENSE`)
+
